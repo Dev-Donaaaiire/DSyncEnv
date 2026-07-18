@@ -1,0 +1,6 @@
+{
+  "env_vars": [
+    "EXAMPLE_VAR"
+  ],
+  "dotfiles": []
+}
